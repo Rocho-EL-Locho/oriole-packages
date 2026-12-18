@@ -37,6 +37,8 @@ files each part needs.
 
 ## How it is made
 
-The packages are built with pmbootstrap from the recipes in pmaports-oriole, signed with the key above and published
-with `tools/publish-repo.py` from pmaports-oriole. Each publication replaces the previous one; the sources and the
-history are in the repositories of the single parts. Licenses: those of the packaged projects (see each package).
+The packages are built from the recipes in [pmaports-oriole](https://github.com/Rocho-EL-Locho/pmaports-oriole) by the
+workflow `build packages` of this repository: pmbootstrap 3.13.0 on a GitHub arm64 runner, started by hand with the list
+of packages. With `publish` it signs the new packages with the repository key, replaces the older builds of the same
+packages, writes and signs the index (`tools/publish-repo.py` from pmaports-oriole) and commits the result. The sources
+and the history are in the repositories of the single parts. Licenses: those of the packaged projects (see each package).

@@ -13,6 +13,8 @@ our services and our forks of libcamera, mesa, NetworkManager and gst-plugins-ba
 
 ## Use
 
+New to this? Start with the [installation guide](https://github.com/Rocho-EL-Locho/pixel6-nura-postmarketos-unofficial/blob/main/docs/install.md).
+
 On a Pixel 6 that already runs postmarketOS edge (systemd edition), as root:
 
 ```sh

@@ -37,9 +37,13 @@ jobs:
       - name: Install pmbootstrap
         run: |
           sudo apt-get update -q
-          sudo apt-get install -y -q git openssl python3 python3-pip pipx
-          pipx install pmbootstrap
+          sudo apt-get install -y -q git openssl python3
+          # pmbootstrap is no longer on PyPI; use the release tag from git like postmarketOS's own CI
+          git clone -q --depth 1 --branch 3.13.0 https://gitlab.nura.eco/nura/pmbootstrap.git "$RUNNER_TEMP/pmbootstrap"
+          mkdir -p "$HOME/.local/bin"
+          ln -sf "$RUNNER_TEMP/pmbootstrap/pmbootstrap.py" "$HOME/.local/bin/pmbootstrap"
           echo "$HOME/.local/bin" >> "$GITHUB_PATH"
+          "$HOME/.local/bin/pmbootstrap" --version
 
       - name: Get the recipes
         run: |

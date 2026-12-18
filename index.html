@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>oriole-packages – apk repository for the Pixel 6 Linux port</title>
+<style>
+body { font-family: system-ui, sans-serif; max-width: 46rem; margin: 2rem auto; padding: 0 1rem; line-height: 1.5; color: #222; }
+pre { background: #f4f4f4; padding: .8rem; overflow-x: auto; }
+code { font-size: .92em; }
+.note { border-left: 4px solid #c0392b; padding: .3rem .9rem; background: #fdf2f1; }
+</style>
+</head>
+<body>
+<h1>oriole-packages</h1>
+<p>Public apk repository for the unofficial port of <a href="https://nura.eco">Nura</a> (formerly postmarketOS) to the
+<b>Google Pixel 6</b> (<code>google-oriole</code>, Tensor gs101): the kernel, the device package, the services and the
+patched libcamera, mesa, NetworkManager and gst-plugins-base.</p>
+
+<p>This address is meant for <code>apk</code>, not for a browser. Everything about the project is here:</p>
+<ul>
+<li><a href="https://github.com/Rocho-EL-Locho/pixel6-nura-postmarketos-unofficial">Main project</a> – what works, roadmap, issues</li>
+<li><a href="https://github.com/Rocho-EL-Locho/pixel6-nura-postmarketos-unofficial/blob/main/docs/install.md">Installation guide</a></li>
+<li><a href="https://github.com/Rocho-EL-Locho/oriole-packages">Repository of this package source</a> (README, list of packages)</li>
+</ul>
+
+<h2>Use</h2>
+<p>On a Pixel 6 that already runs postmarketOS edge (systemd edition), as root:</p>
+<pre><code>wget -O /etc/apk/keys/oriole-packages-8055f15a.rsa.pub https://rocho-el-locho.github.io/oriole-packages/oriole-packages-8055f15a.rsa.pub
+echo "@oriole https://rocho-el-locho.github.io/oriole-packages" &gt;&gt; /etc/apk/repositories
+apk update</code></pre>
+<p>Install and update our packages with the <code>@oriole</code> tag (for example <code>apk add oriole-system@oriole</code>).
+For system upgrades use <code>oriole-upgrade</code> from <code>oriole-system</code>.</p>
+
+<p>Google's files (firmware and the Android parts of the services) are not here: build them yourself from the official factory
+image with <a href="https://github.com/Rocho-EL-Locho/oriole-android-parts">oriole-android-parts</a>.</p>
+
+<p class="note">Code and text were written largely with AI (Claude). Nura and postmarketOS
+<a href="https://docs.nura.eco/policies-and-processes/development/ai-policy.html">do not accept AI-generated contributions</a>:
+do not submit anything from here to them and do not ask them for help with it. Questions and bugs go to the
+<a href="https://github.com/Rocho-EL-Locho/pixel6-nura-postmarketos-unofficial/issues">issues of the main project</a>.
+This is not an official project of Nura, postmarketOS or Google. Emergency calls have never been tested.</p>
+</body>
+</html>

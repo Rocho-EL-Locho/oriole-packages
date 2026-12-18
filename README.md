@@ -31,9 +31,14 @@ never replaces them with the Alpine packages of the same name. For system upgrad
 
 Google's files (firmware and the Android parts of the services: `firmware-google-oriole-*`, `oriole-*-android`)
 must not be distributed. `device-google-oriole` depends on them; build them from the official
-[factory image](https://developers.google.com/android/images) `CP3A.261005.002.A1` yourself (a tool for that is
-planned). The [main project](https://github.com/Rocho-EL-Locho/pixel6-nura-postmarketos-unofficial) explains which
-files each part needs.
+[factory image](https://developers.google.com/android/images) `CP3A.261005.002.A1` yourself with
+[oriole-android-parts](https://github.com/Rocho-EL-Locho/oriole-android-parts). The
+[main project](https://github.com/Rocho-EL-Locho/pixel6-nura-postmarketos-unofficial) explains which files each part
+needs.
+
+## Web page
+
+`index.html` is only the page a browser shows at the repository address; apk does not use it.
 
 ## How it is made
 

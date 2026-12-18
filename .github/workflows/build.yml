@@ -57,8 +57,10 @@ jobs:
       - name: Set up pmbootstrap
         run: |
           yes '' | pmbootstrap --aports "$PWD/pmaports" init > /tmp/pmb-init.log 2>&1 || { cat /tmp/pmb-init.log; exit 1; }
-          pmbootstrap config systemd always
+          # the systemd edition comes with the user interface (Plasma Mobile), as on the phone
           pmbootstrap config device google-oriole
+          pmbootstrap config ui plasma-mobile
+          pmbootstrap config jobs "$(nproc)"
 
       - name: Build
         run: pmbootstrap --details-to-stdout -y build --arch aarch64 ${{ inputs.packages }}

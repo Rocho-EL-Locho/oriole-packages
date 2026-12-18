@@ -51,6 +51,17 @@ jobs:
           git clone -q --depth 1 --branch "${{ inputs.pmaports_oriole_ref }}" \
             https://github.com/Rocho-EL-Locho/pmaports-oriole.git pmaports-oriole
           pmaports-oriole/tools/install-into-pmaports.sh "$PWD/pmaports"
+          # Empty placeholders for the packages with Google's files, so pmbootstrap can resolve the dependencies of
+          # the device package and the services. They are never collected or published.
+          for n in firmware-google-oriole-audio firmware-google-oriole-bt firmware-google-oriole-haptics \
+                   firmware-google-oriole-sensors firmware-google-oriole-wlan oriole-audio-android \
+                   oriole-gnss-android oriole-camera-android oriole-modem-android oriole-fingerprint-android; do
+            mkdir -p "pmaports/device/testing/$n"
+            printf '%s\n' "pkgname=$n" "pkgver=0" "pkgrel=0" \
+              'pkgdesc="CI placeholder; the real package holds Google'"'"'s files (oriole-android-parts)"' \
+              'url="https://github.com/Rocho-EL-Locho/oriole-android-parts"' 'arch="noarch"' 'license="none"' \
+              'options="!check"' 'package() { mkdir -p "$pkgdir"; }' > "pmaports/device/testing/$n/APKBUILD"
+          done
           git -C pmaports -c user.name=ci -c user.email=ci@localhost commit -q -am "pmaports-oriole" || true
           git -C pmaports add -A && git -C pmaports -c user.name=ci -c user.email=ci@localhost commit -q -m "pmaports-oriole new files" || true
 

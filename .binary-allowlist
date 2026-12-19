@@ -58,4 +58,6 @@ aarch64/pipewire-spa-libcamera-99990.8.0-r54.apk
 aarch64/plasma-mobile-back-gesture-1.0.0-r0.apk
 aarch64/py3-libcamera-99990.8.0-r54.apk
 aarch64/py3-libcamera-pyc-99990.8.0-r54.apk
+aarch64/qt6-qtsvg-6.12.1-r100.apk
+aarch64/qt6-qtsvg-dev-6.12.1-r100.apk
 .nojekyll

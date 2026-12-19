@@ -1,7 +1,7 @@
 # oriole-packages
 
 Public apk repository for postmarketOS on the **Google Pixel 6** (`google-oriole`): the kernel, the device package,
-our services and our forks of libcamera, mesa, NetworkManager and gst-plugins-base, built from
+our services and our forks of libcamera, mesa, NetworkManager, gst-plugins-base and qt6-qtsvg, built from
 [pmaports-oriole](https://github.com/Rocho-EL-Locho/pmaports-oriole).
 
 > [!IMPORTANT]
@@ -24,7 +24,8 @@ apk update
 ```
 
 Then install or update our packages with the `@oriole` tag (for example `apk add oriole-system@oriole`), so apk
-never replaces them with the Alpine packages of the same name. For system upgrades use `oriole-upgrade` from
+never replaces them with the Alpine packages of the same name. The forks count too, for example
+`apk add qt6-qtsvg@oriole` (without it, recent GNOME app icons show black squares in Plasma). For system upgrades use `oriole-upgrade` from
 `oriole-system`: it upgrades carefully and puts a new kernel into the other A/B slot, with automatic fallback.
 
 ## What is not here

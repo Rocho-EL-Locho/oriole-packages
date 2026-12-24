@@ -20,12 +20,12 @@ aarch64/kdeconnect-lang-26.08.3-r101.apk
 aarch64/kdeconnect-nftrules-26.08.3-r101.apk
 aarch64/kdeconnect-zsh-completion-26.08.3-r101.apk
 aarch64/libcamera-99990.8.0-r55.apk
-aarch64/libcamera-dev-99990.8.0-r54.apk
-aarch64/libcamera-gstreamer-99990.8.0-r54.apk
+aarch64/libcamera-dev-99990.8.0-r55.apk
+aarch64/libcamera-gstreamer-99990.8.0-r55.apk
 aarch64/libcamera-ipa-99990.8.0-r55.apk
-aarch64/libcamera-raspberrypi-99990.8.0-r54.apk
+aarch64/libcamera-raspberrypi-99990.8.0-r55.apk
 aarch64/libcamera-tools-99990.8.0-r55.apk
-aarch64/libcamera-v4l2-99990.8.0-r54.apk
+aarch64/libcamera-v4l2-99990.8.0-r55.apk
 aarch64/libnm-99991.58.0-r103.apk
 aarch64/linux-postmarketos-gs101-7.3.10-r337.apk
 aarch64/mesa-26.3.2-r100.apk
@@ -82,8 +82,8 @@ aarch64/powerdevil-doc-6.8.4-r100.apk
 aarch64/powerdevil-lang-6.8.4-r100.apk
 aarch64/powerdevil-libs-6.8.4-r100.apk
 aarch64/powerdevil-systemd-6.8.4-r100.apk
-aarch64/py3-libcamera-99990.8.0-r54.apk
-aarch64/py3-libcamera-pyc-99990.8.0-r54.apk
+aarch64/py3-libcamera-99990.8.0-r55.apk
+aarch64/py3-libcamera-pyc-99990.8.0-r55.apk
 aarch64/qt6-qtsvg-6.12.1-r100.apk
 aarch64/qt6-qtsvg-dev-6.12.1-r100.apk
 .nojekyll

@@ -69,13 +69,15 @@ aarch64/oriole-fingerprint-1.0.0-r1.apk
 aarch64/oriole-gnss-1.0.0-r0.apk
 aarch64/oriole-modem-1.3.0-r0.apk
 aarch64/oriole-phosh-1.0.0-r0.apk
-aarch64/oriole-plasma-1.2.0-r0.apk
+aarch64/oriole-plasma-1.3.0-r0.apk
 aarch64/oriole-sensors-1.0.1-r0.apk
-aarch64/oriole-system-1.11.0-r0.apk
+aarch64/oriole-system-1.12.0-r0.apk
 aarch64/pipewire-spa-libcamera-99990.8.0-r56.apk
 aarch64/plasma-camera-26.08.3-r104.apk
 aarch64/plasma-camera-lang-26.08.3-r104.apk
 aarch64/plasma-mobile-back-gesture-1.0.0-r0.apk
+aarch64/plasma-nm-6.8.4-r100.apk
+aarch64/plasma-nm-lang-6.8.4-r100.apk
 aarch64/powerdevil-6.8.4-r101.apk
 aarch64/powerdevil-dev-6.8.4-r101.apk
 aarch64/powerdevil-doc-6.8.4-r101.apk

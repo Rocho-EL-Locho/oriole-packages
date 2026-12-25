@@ -1,8 +1,8 @@
 # oriole-packages
 
 Public apk repository for postmarketOS on the **Google Pixel 6** (`google-oriole`): the kernel, the device package,
-our services and our forks of libcamera, mesa, NetworkManager, gst-plugins-base, qt6-qtsvg, ffmpeg, powerdevil, kdeconnect
-and plasma-camera, built from
+our services and our forks of libcamera, mesa, NetworkManager, gst-plugins-base, qt6-qtsvg, ffmpeg, powerdevil, kdeconnect,
+plasma-camera and plasma-nm, built from
 [pmaports-oriole](https://github.com/Rocho-EL-Locho/pmaports-oriole).
 
 > [!IMPORTANT]
